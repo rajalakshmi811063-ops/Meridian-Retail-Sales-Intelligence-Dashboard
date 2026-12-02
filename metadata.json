@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Retail — Sales Intelligence Dashboard",
+  "description": "Client-side retail sales intelligence dashboard for analyzing weekly sales performance, store targets, regional trends, category return rates, and stockout risk from uploaded Excel workbooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
